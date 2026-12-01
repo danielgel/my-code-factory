@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "engineering-skills",
+  "description": "Project-neutral agent skills for UI, backend and architecture work.",
+  "owner": {
+    "name": "danielgel"
+  },
+  "plugins": [
+    {
+      "name": "engineering-skills",
+      "description": "Seventeen skills: error and recovery copy, client async state, shared UI, UX research, WCAG 2.2 accessibility, UI screenshot proof, web performance budgets, recoverable failure states, safe object replacement, HAR analysis, HTTP endpoint hardening, safe backend releases, cross-boundary contracts, state ownership, feature flags, runtime boundaries, build supply chain.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}
