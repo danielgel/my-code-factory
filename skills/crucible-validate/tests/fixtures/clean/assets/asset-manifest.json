@@ -1,0 +1,11 @@
+[
+  {
+    "id": "vfx-telegraph-slash",
+    "class": "vfx-sheet",
+    "tasks": ["T-0051"],
+    "design_ref": "design/00-vision-pillars.md#p1-readable-at-a-glance",
+    "spec": { "dims": [512, 512], "frames": 8, "fps": 24, "alpha": true, "atlas": "vfx-combat" },
+    "prompt_file": "assets/prompts/vfx-telegraph-slash.md",
+    "acceptance": "readable at 25% scale on both light and dark tiles"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "$governs": "data/curves.json",
+  "type": "object",
+  "required": ["stamina_regen", "xp_curve"],
+  "properties": {
+    "stamina_regen": {
+      "type": "object",
+      "required": ["base", "per_level", "unit"],
+      "properties": {
+        "base": { "type": "number" },
+        "per_level": { "type": "number" },
+        "unit": { "type": "string" }
+      }
+    },
+    "xp_curve": { "type": "object" }
+  }
+}

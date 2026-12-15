@@ -1,0 +1,3 @@
+{
+  "stamina_regen": { "base": "four", "unit": "per_second" }
+}

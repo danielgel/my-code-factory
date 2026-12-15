@@ -1,0 +1,4 @@
+{
+  "stamina_regen": { "base": 4, "per_level": 0.5, "unit": "per_second" },
+  "xp_curve": { "exponent": 1.6, "base": 100 }
+}

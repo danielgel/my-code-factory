@@ -1,0 +1,20 @@
+[
+  {
+    "id": "vfx-missing-prompt",
+    "class": "vfx-sheet",
+    "tasks": [],
+    "design_ref": "design/00-vision-pillars.md#ghost-anchor",
+    "spec": { "dims": [512, 512] },
+    "prompt_file": "assets/prompts/vfx-missing-prompt.md",
+    "acceptance": ""
+  },
+  {
+    "id": "vfx-missing-prompt",
+    "class": "sfx",
+    "tasks": ["T-9999"],
+    "design_ref": "design/00-vision-pillars.md#p1-readable-at-a-glance",
+    "spec": {},
+    "prompt_file": "assets/prompts/also-missing.md",
+    "acceptance": "punchy"
+  }
+]
